@@ -1,0 +1,12 @@
+<!-- Placeholder. Replace with your own avatar_idle_sheet.webp sprite sheet
+     (8 columns, 384 px frames) for the animated avatar. Without a bitmap
+     sheet AvatarView simply skips drawing the avatar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="384dp"
+    android:height="384dp"
+    android:viewportWidth="384"
+    android:viewportHeight="384">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M0,0h384v384h-384z" />
+</vector>
